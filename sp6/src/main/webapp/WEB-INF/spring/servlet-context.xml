@@ -1,0 +1,39 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+	   xmlns:mvc="http://www.springframework.org/schema/mvc"
+	   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	   xmlns:context="http://www.springframework.org/schema/context"
+	   xmlns:security="http://www.springframework.org/schema/security"
+	   xsi:schemaLocation="
+			http://www.springframework.org/schema/beans
+			https://www.springframework.org/schema/beans/spring-beans.xsd
+			
+			http://www.springframework.org/schema/mvc
+			https://www.springframework.org/schema/mvc/spring-mvc.xsd
+			
+			http://www.springframework.org/schema/context 
+			https://www.springframework.org/schema/context/spring-context.xsd
+			
+			http://www.springframework.org/schema/security 
+			https://www.springframework.org/schema/security/spring-security.xsd">
+
+    <!-- @Controller, @GetMapping, @RequestParam... 사용할 수 있도록 활성화 
+    	Spring MVC 핵심 기능 자동 활성화
+    -->
+	<mvc:annotation-driven/>
+	
+	<!-- View Resolver 설정. 컨트롤러가 반환한 이름을 JSP 파일 경로로 변환합니다. -->
+	<bean class="org.springframework.web.servlet.view.InternalResourceViewResolver">
+		<property name="prefix" value="/WEB-INF/views/" />
+		<property name="suffix" value=".jsp" />
+	</bean>
+	
+	<mvc:resources location="/resources/" mapping="/resources/**" />
+	<bean id="multipartResolver" class="org.springframework.web.multipart.support.StandardServletMultipartResolver" />
+	
+	<!-- Component Scan. 해당 패키지의 컨트롤러를 탐색하여 빈으로 등록합니다. -->
+	<context:component-scan base-package="org.zerock.controller" />
+	
+	<!-- Spring Security 사용시 주석 해제 -->
+	<!-- <security:global-method-security pre-post-annotations="enabled" /> -->
+	
+</beans>

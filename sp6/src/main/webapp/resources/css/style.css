@@ -1,0 +1,199 @@
+/* ===============================
+   게시판 전체 레이아웃
+================================ */
+.board-wrapper {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+/* ===============================
+   게시판 상단 (제목 / 버튼 / 검색)
+================================ */
+.board-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.board-header h5 {
+  font-weight: 700;
+  margin: 0;
+}
+
+.board-actions {
+  display: flex;
+  gap: 8px;
+}
+
+/* ===============================
+   테이블 기본
+================================ */
+.board-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.board-table thead th {
+  background-color: #f8f9fa;
+  font-weight: 600;
+  font-size: 14px;
+  text-align: center;
+  border-bottom: 2px solid #e9ecef;
+  padding: 14px 10px;
+}
+
+.board-table tbody td {
+  padding: 14px 10px;
+  font-size: 14px;
+  vertical-align: middle;
+  border-bottom: 1px solid #f1f3f5;
+}
+
+/* ===============================
+   행 Hover 효과
+================================ */
+.board-table tbody tr {
+  transition: background-color 0.15s ease;
+}
+
+.board-table tbody tr:hover {
+  background-color: #f8f9fa;
+  cursor: pointer;
+}
+
+/* ===============================
+   제목 컬럼 강조
+================================ */
+.board-title {
+  font-weight: 600;
+  color: #212529;
+}
+
+.board-title:hover {
+  text-decoration: underline;
+}
+
+.board-reply-count {
+  margin-left: 6px;
+  color: #868e96;
+  font-size: 13px;
+}
+
+/* ===============================
+   작성자 / 날짜 / 조회수
+================================ */
+.board-writer {
+  color: #495057;
+}
+
+.board-date {
+  color: #868e96;
+  font-size: 13px;
+}
+
+.board-view {
+  font-size: 13px;
+  color: #495057;
+}
+
+/* ===============================
+   페이징
+================================ */
+.pagination {
+  margin-top: 24px;
+}
+
+.pagination .page-link {
+  border-radius: 8px;
+  margin: 0 3px;
+  color: #495057;
+}
+
+.pagination .active .page-link {
+  background-color: #4e73df;
+  border-color: #4e73df;
+  color: #fff;
+}
+
+/* ===============================
+   검색 영역
+================================ */
+.board-search {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 20px;
+}
+
+.board-search select,
+.board-search input {
+  max-width: 160px;
+}
+
+.board-search button {
+  min-width: 80px;
+}
+
+/* ===============================
+   글쓰기 버튼
+================================ */
+.btn-write {
+  background-color: #4e73df;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 20px;
+  padding: 6px 16px;
+}
+
+.btn-write:hover {
+  background-color: #3b5bdb;
+}
+.table tbody tr {
+  transition: background-color 0.15s ease;
+}
+
+.table tbody tr:hover {
+  background-color: #f1f3f5;
+}
+
+.table td, .table th {
+  padding: 14px 12px;
+  vertical-align: middle;
+}
+.board-title {
+  font-weight: 600;
+  color: #212529;
+  text-decoration: none;
+}
+
+.board-title:hover {
+  text-decoration: underline;
+}
+
+.reply-count {
+  margin-left: 6px;
+  font-size: 13px;
+  color: #868e96;
+}
+.board-container {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+}
+.pagination .page-link {
+  border-radius: 8px;
+  margin: 0 3px;
+  color: #495057;
+}
+
+.pagination .active .page-link {
+  background-color: #4e73df;
+  border-color: #4e73df;
+  color: #fff;
+}
+
